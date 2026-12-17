@@ -1,12 +1,24 @@
-# React + Vite
+# 💙 Happy Day, Dad
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una landing page que hice para felicitar a mi papá en el Día del Padre, con un poema y una galería de recuerdos.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Qué incluye
 
-## Expanding the ESLint configuration
+- Portada con un mensaje de felicitación y fondo estrellado.
+- Sección con un poema.
+- Galería de fotos adaptable a celular y escritorio.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Cómo correrlo
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+Hecho con cariño por [BrayDev](https://github.com/code-braydev).
